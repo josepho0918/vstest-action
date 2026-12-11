@@ -30,7 +30,7 @@ jobs:
           version: 12.29.0
 
       - name: Installing node_modules
-        run: pnpm install --minimum-release-age=0
+        run: pnpm install
         
       - name: Build GitHub Acton
         run: pnpm run build
