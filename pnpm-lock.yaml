@@ -88,8 +88,8 @@ importers:
         specifier: ^29.4.16
         version: 29.4.16(@babel/core@8.1.9)(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@8.1.9)(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(typescript@5.9.3)
       ts-loader:
-        specifier: ^10.0.1
-        version: 10.0.1(typescript@5.9.3)(webpack@5.113.0(uglify-js@3.19.3))
+        specifier: ^10.0.2
+        version: 10.0.2(typescript@5.9.3)(webpack@5.113.0(uglify-js@3.19.3))
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -3253,8 +3253,8 @@ packages:
       jest-util:
         optional: true
 
-  ts-loader@10.0.1:
-    resolution: {integrity: sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==}
+  ts-loader@10.0.2:
+    resolution: {integrity: sha512-NvmmvleA80rcPS7a+T3a+Yn7yEPk3/V+9J35D/+kVMH9Hf67Ag4AwhlurZ0bMFZPisS1LmWkjMVJmHjop5rWyg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       loader-utils: '*'
@@ -7325,7 +7325,7 @@ snapshots:
       babel-jest: 30.5.2(@babel/core@8.1.9)(supports-color@8.1.1)
       jest-util: 30.5.1
 
-  ts-loader@10.0.1(typescript@5.9.3)(webpack@5.113.0(uglify-js@3.19.3)):
+  ts-loader@10.0.2(typescript@5.9.3)(webpack@5.113.0(uglify-js@3.19.3)):
     dependencies:
       picocolors: 1.1.1
       picomatch: 4.0.7
